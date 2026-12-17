@@ -276,6 +276,7 @@ p{margin:0}
 
 /* ---------- Prova social ---------- */
 .proof{background:var(--ink)}
+.pain + .proof,.author + .offer{padding-top:0} /* faixas vizinhas com o mesmo fundo */
 .note-tag{display:inline-flex;gap:8px;align-items:center;font-size:12.5px;font-weight:600;color:var(--muted);border:1px dashed var(--moss);padding:6px 12px;border-radius:3px}
 .testis{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
 .testi{display:grid;gap:18px;align-content:start;padding:30px 28px;background:var(--forest);border:1px solid var(--moss);border-radius:4px;min-width:0;position:relative}
@@ -576,6 +577,34 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </div>
 </section>
 
+<!-- PROVA SOCIAL -->
+<section class="band proof" aria-labelledby="h-proof">
+  <div class="wrap">
+    <div class="sec-head center">
+      <span class="eyebrow rv">Quem já leu</span>
+      <h2 id="h-proof" class="rv d1">Servidores que <span class="gold-text">mudaram de rota</span></h2>
+      <span class="note-tag rv d2">Depoimentos ilustrativos para o layout · substituir pelos relatos reais dos leitores</span>
+    </div>
+    <div class="testis">
+      <article class="testi rv">
+        <div class="stars" aria-label="5 de 5 estrelas"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></div>
+        <blockquote>“Eu tinha três consignados ao mesmo tempo e achava normal. O capítulo sobre o mapa das dívidas me fez enxergar quanto eu pagava de juros por mês. Foi um choque e o começo da mudança.”</blockquote>
+        <div class="who"><span class="avatar">AP</span><div><b>Ana Paula R.</b><span>Professora da rede estadual</span></div></div>
+      </article>
+      <article class="testi rv d1">
+        <div class="stars" aria-label="5 de 5 estrelas"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></div>
+        <blockquote>“Linguagem de quem é do meio. Ele fala do contracheque, da margem consignável, da realidade da tropa. Em seis meses quitei o cartão e comecei minha reserva.”</blockquote>
+        <div class="who"><span class="avatar">MV</span><div><b>Marcos V.</b><span>Sargento da Polícia Militar</span></div></div>
+      </article>
+      <article class="testi rv d2">
+        <div class="stars" aria-label="5 de 5 estrelas"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></div>
+        <blockquote>“Li com meu marido e foi a primeira vez que conversamos sobre dinheiro sem brigar. Hoje temos um orçamento no papel e a primeira aplicação feita.”</blockquote>
+        <div class="who"><span class="avatar">JT</span><div><b>Juliana T.</b><span>Analista judiciária</span></div></div>
+      </article>
+    </div>
+  </div>
+</section>
+
 <!-- VIRADA -->
 <section class="band turn" aria-label="Palavra do autor">
   <div class="wrap">
@@ -695,34 +724,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <span>Engenheiro de Segurança de Incêndio</span>
         <span>Master Coach Integral Sistêmico</span>
       </div>
-    </div>
-  </div>
-</section>
-
-<!-- PROVA SOCIAL -->
-<section class="band proof" aria-labelledby="h-proof">
-  <div class="wrap">
-    <div class="sec-head center">
-      <span class="eyebrow rv">Quem já leu</span>
-      <h2 id="h-proof" class="rv d1">Servidores que <span class="gold-text">mudaram de rota</span></h2>
-      <span class="note-tag rv d2">Depoimentos ilustrativos para o layout · substituir pelos relatos reais dos leitores</span>
-    </div>
-    <div class="testis">
-      <article class="testi rv">
-        <div class="stars" aria-label="5 de 5 estrelas"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></div>
-        <blockquote>“Eu tinha três consignados ao mesmo tempo e achava normal. O capítulo sobre o mapa das dívidas me fez enxergar quanto eu pagava de juros por mês. Foi um choque e o começo da mudança.”</blockquote>
-        <div class="who"><span class="avatar">AP</span><div><b>Ana Paula R.</b><span>Professora da rede estadual</span></div></div>
-      </article>
-      <article class="testi rv d1">
-        <div class="stars" aria-label="5 de 5 estrelas"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></div>
-        <blockquote>“Linguagem de quem é do meio. Ele fala do contracheque, da margem consignável, da realidade da tropa. Em seis meses quitei o cartão e comecei minha reserva.”</blockquote>
-        <div class="who"><span class="avatar">MV</span><div><b>Marcos V.</b><span>Sargento da Polícia Militar</span></div></div>
-      </article>
-      <article class="testi rv d2">
-        <div class="stars" aria-label="5 de 5 estrelas"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></div>
-        <blockquote>“Li com meu marido e foi a primeira vez que conversamos sobre dinheiro sem brigar. Hoje temos um orçamento no papel e a primeira aplicação feita.”</blockquote>
-        <div class="who"><span class="avatar">JT</span><div><b>Juliana T.</b><span>Analista judiciária</span></div></div>
-      </article>
     </div>
   </div>
 </section>
